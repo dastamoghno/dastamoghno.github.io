@@ -11,6 +11,20 @@ A central theme of my current research is using world knowledge as a prior to ma
 
 I previously earned a Master's degree in Electrical Engineering from the Indian Institute of Technology, Delhi. Explore my [Publications](/publications/), [Talks](/talks/), [Teaching](/teaching/), or view my [CV](/cv/).
 
+## Latest News
+
+<div class="latest-news">
+  {% for item in site.data.latest_news %}
+    <article class="latest-news__item">
+      <div class="latest-news__meta">
+        <time>{{ item.date }}</time>
+        <span>{{ item.category }}</span>
+      </div>
+      <p>{{ item.text }} <a href="{{ item.url | relative_url }}" aria-label="Read more about {{ item.text | escape }}">Read more <span aria-hidden="true">&rarr;</span></a></p>
+    </article>
+  {% endfor %}
+</div>
+
 ## Talks
 - Processing-in-memory (PIM) architectures and systems
 - Machine learning accelerator hardware/software co-design

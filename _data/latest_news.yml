@@ -1,0 +1,14 @@
+- date: "2025"
+  category: "Publication"
+  text: "Our work on robust reasoning and learning with brain-inspired representations under hardware-induced nonlinearities appeared at GLSVLSI 2025."
+  url: "/publication/2025-01-01-Robust-Reasoning-and-Learning-with-Brain-Inspired-Representations-under-Hardware-Induced-Nonlinearities-chung2025robust"
+
+- date: "2025"
+  category: "Publication"
+  text: "Our paper, Neuro-Photonix, was published in the IEEE Transactions on Circuits and Systems for Artificial Intelligence."
+  url: "/publication/2025-01-01-Neuro-Photonix-Enabling-Near-Sensor-Neuro-Symbolic-AI-Computing-on-Silicon-Photonics-Substrate-najafi2025neuro"
+
+- date: "2025"
+  category: "Preprint"
+  text: "We introduced LVLM_CSP, a framework for accelerating large vision-language models for reasoning segmentation."
+  url: "/publication/2025-01-01-LVLM_CSP-Accelerating-Large-Vision-Language-Models-via-Clustering-Scattering-and-Pruning-for-Reasoning-Segmentation-chen2025lvlm_csp"
