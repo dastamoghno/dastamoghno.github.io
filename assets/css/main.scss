@@ -41,3 +41,58 @@
     "vendor/font-awesome/brands",
     "vendor/magnific-popup/magnific-popup"
 ;
+
+/* Homepage news timeline */
+.latest-news {
+  margin: 1.25rem 0 2rem;
+  border-top: 1px solid var(--global-border-color);
+}
+
+.latest-news__item {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 0.3fr) 1fr;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.latest-news__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  font-size: 0.75em;
+  font-weight: 700;
+}
+
+.latest-news__meta time {
+  color: var(--global-text-color-light);
+}
+
+.latest-news__meta span {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  color: var(--global-link-color);
+  background: color-mix(in srgb, var(--global-link-color) 10%, transparent);
+}
+
+.latest-news__item p {
+  margin: 0;
+}
+
+.latest-news__item a {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .latest-news__item {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .latest-news__meta {
+    flex-direction: row;
+    align-items: center;
+  }
+}
