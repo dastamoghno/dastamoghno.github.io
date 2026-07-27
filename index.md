@@ -5,12 +5,9 @@ author_profile: true
 permalink: /
 ---
 
-I am a Ph.D. student in Computer Science at the University of California, Irvine, focusing on computer architecture, AI hardware accelerators, and processing-in-memory systems. My research interests include:
+My research focuses on efficient collaborative AI systems and hardware–software co-design for intelligent edge platforms. I am particularly interested in reducing the computation, communication, and memory overhead of multi-sensor perception and modern deep learning models while preserving accuracy and real-time performance. My work spans efficient sensor fusion, edge AI, processing-in-memory architectures, and resource-aware machine learning for autonomous and embodied systems.
 
-- Processing-in-memory (PIM)
-- Machine learning accelerator hardware/software co-design
-- Energy-efficient AI architectures (HDC, SNN)
-- Neurosymbolic AI
+A central theme of my current research is using world knowledge as a prior to make multi-agent perception, fusion, reasoning, and inference more efficient. Such prior knowledge may include physical topology, spatial relationships, sensor geometry, temporal structure, task semantics, and known interaction patterns among agents. By incorporating these structural priors, collaborative systems can selectively process, communicate, and fuse only the information that is relevant to the task, rather than modeling all possible interactions. My current work applies this principle to scalable roadside multi-radar perception, where deployment geometry and field-of-view overlap are used to construct sparse attention patterns that reduce fusion complexity while preserving perception accuracy. More broadly, I aim to develop resource-efficient collaborative intelligence systems that use structured knowledge to operate under stringent latency, energy, bandwidth, and memory constraints.
 
 I previously earned a Master's degree in Electrical Engineering from the Indian Institute of Technology, Delhi. Explore my [Publications](/publications/), [Talks](/talks/), [Teaching](/teaching/), or view my [CV](/cv/).
 
@@ -19,6 +16,12 @@ I previously earned a Master's degree in Electrical Engineering from the Indian 
 - Machine learning accelerator hardware/software co-design
 - Energy-efficient AI architectures (HDC, SNN)
 - Neurosymbolic AI
+
+### Featured Talk
+
+![Presenting radar-vision multimodal fusion research at UC Irvine]({{ '/images/IRT_talk.jpeg' | relative_url }})
+
+I presented our work on radar-vision multimodal fusion for road user safety at UC Irvine's Calit2 Interdisciplinary Research Teams mid-program review, highlighting robust camera-radar fusion pipelines for low-light and adverse weather driving conditions.
 
 ## Teaching
 - FQ' 2025 — **CS178: Machine Learning and Data Mining**, Teaching Assistant
