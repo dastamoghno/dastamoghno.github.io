@@ -1,7 +1,7 @@
 ---
 title: "FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception"
 collection: publications
-category: preprints
+category: conferences
 permalink: /publication/2026-09-24-FRESHLATENT-Channel-Aware-Latent-Adaptation-for-Resource-Constrained-Embodied-VLM-Perception-bhattacharjya2026freshlatent
 date: 2026-09-24
 venue: 'arXiv preprint arXiv:2609.30629'
