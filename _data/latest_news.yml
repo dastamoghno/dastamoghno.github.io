@@ -1,3 +1,8 @@
+- date: "Nov 2026"
+  category: "Preprint"
+  text: "AsyncMixVLA: runtime asynchronous policy switching for VLA robot control under dynamic environments."
+  url: "/publication/2026-11-21-AsyncMixVLA-Runtime-Asynchronous-Robot-Policy-Switching-for-Adaptation-to-Dynamic-Environments-das2026asyncmixvla"
+
 - date: "2025"
   category: "Publication"
   text: "Our work on robust reasoning and learning with brain-inspired representations under hardware-induced nonlinearities appeared at GLSVLSI 2025."
