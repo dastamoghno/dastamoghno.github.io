@@ -1,7 +1,7 @@
 ---
 title: "AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments"
 collection: publications
-category: preprints
+category: conferences
 permalink: /publication/2026-11-21-AsyncMixVLA-Runtime-Asynchronous-Robot-Policy-Switching-for-Adaptation-to-Dynamic-Environments-das2026asyncmixvla
 date: 2026-11-21
 venue: 'arXiv preprint arXiv:2611.28585'

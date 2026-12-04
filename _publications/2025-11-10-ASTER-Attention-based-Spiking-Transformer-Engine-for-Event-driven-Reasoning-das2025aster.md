@@ -1,7 +1,7 @@
 ---
 title: "ASTER: Attention-based Spiking Transformer Engine for Event-driven Reasoning"
 collection: publications
-category: preprints
+category: conferences
 permalink: /publication/2025-11-10-ASTER-Attention-based-Spiking-Transformer-Engine-for-Event-driven-Reasoning-das2025aster
 date: 2025-11-10
 venue: 'arXiv preprint arXiv:2511.06770'
