@@ -1,8 +1,9 @@
 ---
 title: "Neuro-Photonix: Enabling Near-Sensor Neuro-Symbolic AI Computing on Silicon Photonics Substrate"
 collection: publications
+category: manuscripts
 permalink: /publication/2025-01-01-Neuro-Photonix-Enabling-Near-Sensor-Neuro-Symbolic-AI-Computing-on-Silicon-Photonics-Substrate-najafi2025neuro
-date: 2025-01-01
+date: 2025-02-04
 venue: 'IEEE Transactions on Circuits and Systems for Artificial Intelligence'
 citation: ' Deniz Najafi,  Hamza Barkam,  Mehrdad Morsali,  SungHeon Jeong,  Tamoghno Das,  Arman Roohi,  Mahdi Nikdast,  Mohsen Imani,  Shaahin Angizi, &quot;Neuro-Photonix: Enabling Near-Sensor Neuro-Symbolic AI Computing on Silicon Photonics Substrate.&quot; IEEE Transactions on Circuits and Systems for Artificial Intelligence, 2025.'
 ---
