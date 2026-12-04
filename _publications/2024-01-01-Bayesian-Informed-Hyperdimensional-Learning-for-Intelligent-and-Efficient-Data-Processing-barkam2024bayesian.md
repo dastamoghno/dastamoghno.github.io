@@ -1,6 +1,7 @@
 ---
 title: "Bayesian-Informed Hyperdimensional Learning for Intelligent and Efficient Data Processing"
 collection: publications
+category: conferences
 permalink: /publication/2024-01-01-Bayesian-Informed-Hyperdimensional-Learning-for-Intelligent-and-Efficient-Data-Processing-barkam2024bayesian
 date: 2024-01-01
 venue: 'In the proceedings of 2024 ACM/IEEE International Conference On Computer Aided Design (ICCAD)'
